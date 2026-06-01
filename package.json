@@ -1,0 +1,28 @@
+{
+  "name": "claude-cli-api",
+  "version": "1.0.0",
+  "description": "OpenAI-compatible API server wrapping the Claude Code CLI with tmux session control",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "claude-cli-api": "./server.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "start:tmux": "node server.js --mode tmux",
+    "start:pipe": "node server.js --mode pipe"
+  },
+  "keywords": [
+    "claude",
+    "openai",
+    "api",
+    "cli",
+    "tmux",
+    "wrapper",
+    "anthropic"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
